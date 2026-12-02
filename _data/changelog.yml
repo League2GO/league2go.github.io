@@ -10,6 +10,15 @@
 
 - week: 2026-11-30
   entries:
+    - audience: players
+      help: player-guide
+      en:
+        title: "The next game higher on your schedule"
+        body: "On **My schedule**, your last game is now one short row with its date, the teams and the score. Your next game shows higher on the screen. Tap the row to open the game. **Show previous games** still shows your older games in full."
+      fr:
+        title: "Votre prochaine partie plus haut dans votre horaire"
+        body: "Dans **Mon horaire**, votre dernière partie est maintenant une seule ligne courte avec sa date, les équipes et le pointage. Votre prochaine partie s'affiche plus haut à l'écran. Touchez la ligne pour ouvrir la partie. **Voir les parties précédentes** affiche toujours vos parties plus anciennes au complet."
+
     - audience: everyone
       help: results-standings-statistics
       en:
