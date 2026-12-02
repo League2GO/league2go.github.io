@@ -10,6 +10,15 @@
 
 - week: 2026-11-30
   entries:
+    - audience: managers
+      help: player-payments-guide
+      en:
+        title: "A payment the player just made is kept"
+        body: "When a player pays a payment request at the same moment that you cancel it, write it off or change it, the payment is now kept. The app tells you that the player just paid. You can still change the note. This is also true for a substitute who just paid for a spot."
+      fr:
+        title: "Un paiement que le joueur vient de faire est conservé"
+        body: "Quand un joueur paie une demande de paiement au moment où vous l'annulez, la radiez ou la modifiez, le paiement est maintenant conservé. L'application vous indique que le joueur vient de payer. Vous pouvez encore modifier la note. C'est la même chose pour un remplaçant qui vient de payer sa place."
+
     - audience: everyone
       help: results-standings-statistics
       en:
