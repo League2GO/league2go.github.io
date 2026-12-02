@@ -8,6 +8,17 @@
 #
 # French copy: vous, no space before ? ! : ; or $, straight apostrophes.
 
+- week: 2026-11-30
+  entries:
+    - audience: everyone
+      help: results-standings-statistics
+      en:
+        title: "See the reason of each penalty"
+        body: "On the **Results** tab of a game, each penalty now shows the note that the scorekeeper wrote, for example the penalty code and its reason."
+      fr:
+        title: "Voir la raison de chaque pénalité"
+        body: "Dans l'onglet **Résultats** d'une partie, chaque pénalité affiche maintenant la note écrite par le marqueur, par exemple le code de la pénalité et sa raison."
+
 - week: 2026-11-16
   entries:
     - audience: managers
