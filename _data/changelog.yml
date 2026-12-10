@@ -8,6 +8,17 @@
 #
 # French copy: vous, no space before ? ! : ; or $, straight apostrophes.
 
+- week: 2026-12-07
+  entries:
+    - audience: everyone
+      help: game-day
+      en:
+        title: "Every player can print the lineup"
+        body: "Players now also see the game menu (the round button at the top of the game page). Open it and choose **Print Lineup** to print the lineup sheet. Before, only managers and captains had this item."
+      fr:
+        title: "Tous les joueurs peuvent imprimer l'alignement"
+        body: "Les joueurs voient maintenant aussi le menu de la partie (le bouton rond en haut de la page de la partie). Ouvrez-le et choisissez **Imprimer l'alignement** pour imprimer la feuille d'alignement. Avant, seuls les gestionnaires et les capitaines avaient cette option."
+
 - week: 2026-11-30
   entries:
     - audience: players
