@@ -8,6 +8,16 @@
 #
 # French copy: vous, no space before ? ! : ; or $, straight apostrophes.
 
+- week: 2026-12-14
+  entries:
+    - audience: managers
+      en:
+        title: "Reports for every manager: player absences and who played with whom"
+        body: "Every manager now has **Reports** in the **More** menu. **Attendance** shows, for each regular player, the games, the absences, the absences less than 24 h before the game and the absence rate. Tap a player to see the list of his absences. In a pickup league, **Who played with whom** shows, for each pair of players, how many games they played together and against each other. Each report has an **Export** button. Team captains see **Attendance** for their own team."
+      fr:
+        title: "Rapports pour tous les gestionnaires: absences des joueurs et qui a joué avec qui"
+        body: "Tous les gestionnaires ont maintenant **Rapports** dans le menu **Plus**. **Présences** montre, pour chaque joueur régulier, les parties, les absences, les absences à moins de 24 h de la partie et le taux d'absence. Touchez un joueur pour voir la liste de ses absences. Dans une ligue pickup, **Qui a joué avec qui** montre, pour chaque paire de joueurs, combien de parties ils ont jouées ensemble et l'un contre l'autre. Chaque rapport a un bouton **Exporter**. Les capitaines voient **Présences** pour leur propre équipe."
+
 - week: 2026-12-07
   entries:
     - audience: everyone
