@@ -11,6 +11,15 @@
 - week: 2026-12-14
   entries:
     - audience: managers
+      help: managing-substitutes
+      en:
+        title: "See what the substitute search did, and why"
+        body: "On the game page, a new **Substitution history** panel under each team tells what the automatic substitute search did, day by day: each absence, the player count against the minimum, the spot that the search chose and why, each group that got requests, and how the people answered. Closed, the panel says what the search does now and when it asks the next group. An empty spot now shows its state as its title (**Search in progress**, **Search not started**, **Empty spot**), its last event, and one button: the ranking range that the search looks in, which opens the substitutes. Team captains see the panel for their own team."
+      fr:
+        title: "Voir ce que la recherche de remplaçants a fait, et pourquoi"
+        body: "Dans la page de la partie, un nouveau panneau **Historique des remplacements** sous chaque équipe montre ce que la recherche automatique de remplaçants a fait, jour par jour: chaque absence, le nombre de joueurs comparé au minimum, la place que la recherche a choisie et pourquoi, chaque groupe qui a reçu des demandes, et les réponses. Fermé, le panneau dit ce que la recherche fait maintenant et quand elle contacte le groupe suivant. Une place vide montre maintenant son état comme titre (**Recherche en cours**, **Recherche à venir**, **Place libre**), son dernier événement et un seul bouton: la plage de force que la recherche cherche, qui ouvre les remplaçants. Les capitaines voient le panneau pour leur propre équipe."
+
+    - audience: managers
       en:
         title: "Reports for every manager: player absences and who played with whom"
         body: "Every manager now has **Reports** in the **More** menu. **Attendance** shows, for each regular player, the games, the absences, the absences less than 24 h before the game and the absence rate. Tap a player to see the list of his absences. In a pickup league, **Who played with whom** shows, for each pair of players, how many games they played together and against each other. Each report has an **Export** button. Team captains see **Attendance** for their own team."
