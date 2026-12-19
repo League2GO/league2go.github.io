@@ -13,6 +13,15 @@
     - audience: managers
       help: managing-substitutes
       en:
+        title: "The substitute search stops when you fill a spot yourself"
+        body: "When you put a player in an empty spot yourself, the automatic substitute search now checks your team again. If the team has the minimum number of players again, the search stops on the other spots, and substitutes get no more requests that nobody needs. When you remove the empty spot that the search runs on, and the team is still below the minimum, the search continues on another empty spot of the same position."
+      fr:
+        title: "La recherche de remplaçants s'arrête quand vous remplissez une place vous-même"
+        body: "Quand vous placez vous-même un joueur dans une place libre, la recherche automatique de remplaçants vérifie maintenant votre équipe à nouveau. Si l'équipe a de nouveau le nombre minimum de joueurs, la recherche s'arrête sur les autres places, et les remplaçants ne reçoivent plus de demandes inutiles. Quand vous retirez la place libre où la recherche est en cours et que l'équipe est encore sous le minimum, la recherche continue sur une autre place libre de la même position."
+
+    - audience: managers
+      help: managing-substitutes
+      en:
         title: "See what the substitute search did, and why"
         body: "On the game page, a new **Substitution history** panel under each team tells what the automatic substitute search did, day by day: each absence, the player count against the minimum, the spot that the search chose and why, each group that got requests, and how the people answered. Closed, the panel says what the search does now and when it asks the next group. An empty spot now shows its state as its title (**Search in progress**, **Search not started**, **Empty spot**), its last event, and one button: the ranking range that the search looks in, which opens the substitutes. Team captains see the panel for their own team."
       fr:
