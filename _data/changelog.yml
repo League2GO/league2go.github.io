@@ -8,6 +8,17 @@
 #
 # French copy: vous, no space before ? ! : ; or $, straight apostrophes.
 
+- week: 2026-12-21
+  entries:
+    - audience: managers
+      help: schedule-and-calendar
+      en:
+        title: "See how many substitutes each game still needs"
+        body: "In your league's **Schedule**, the red label on a game now shows how many substitutes the game still needs, for example **2 substitutes needed**. When one of them is a goalie, the label says so: **3 substitutes, incl. 1 goalie**. The number counts only the spots that must be filled to reach your minimum number of players. You see it in the list, and in the calendar when you choose a day. Team captains see the number for their own team."
+      fr:
+        title: "Voir combien de remplaçants il manque à chaque partie"
+        body: "Dans l'**Horaire** de votre ligue, l'étiquette rouge d'une partie montre maintenant combien de remplaçants il manque encore, par exemple **2 remplaçants recherchés**. Quand l'un d'eux est un gardien, l'étiquette le dit: **3 remplaçants, dont 1 gardien**. Le nombre compte seulement les places à remplir pour atteindre votre nombre minimum de joueurs. Vous le voyez dans la liste, et dans le calendrier quand vous choisissez un jour. Les capitaines voient le nombre pour leur propre équipe."
+
 - week: 2026-12-14
   entries:
     - audience: managers
