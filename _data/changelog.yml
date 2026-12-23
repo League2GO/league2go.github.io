@@ -13,6 +13,15 @@
     - audience: managers
       help: schedule-and-calendar
       en:
+        title: "The number of substitutes in the calendar on your phone"
+        body: "On a phone, when you choose a day in your league's calendar, each game that needs substitutes now shows how many, beside the red flag. The number includes the goalies. Tap **Details** to see if one of them is a goalie."
+      fr:
+        title: "Le nombre de remplaçants dans le calendrier sur votre téléphone"
+        body: "Sur un téléphone, quand vous choisissez un jour dans le calendrier de votre ligue, chaque partie qui a besoin de remplaçants montre maintenant combien, à côté du drapeau rouge. Le nombre comprend les gardiens. Touchez **Détails** pour voir si l'un d'eux est un gardien."
+
+    - audience: managers
+      help: schedule-and-calendar
+      en:
         title: "See the games of a day under the calendar on your phone"
         body: "On a phone, open your league's **Schedule** and choose **Calendar**. When you choose a day, its games now show under the month, one per line, with the time and the two teams. A game that needs an action from you is in red. Tap a line to open the game, or tap **Details** to see the day with the menu of each game. Old links and bookmarks to the calendar now open the calendar, not the list."
       fr:
