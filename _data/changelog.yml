@@ -13,6 +13,15 @@
     - audience: managers
       help: schedule-and-calendar
       en:
+        title: "Go to the previous or next game from the game page"
+        body: "When you open a game from your league's **Schedule**, two arrows at the top of the page now take you to the previous and the next game of the season. You no longer go back to the schedule between two games. If you typed scores and did not save them, the page asks you first. When you go back to the calendar, it shows the month and the day that you left. Scorekeepers have the arrows too."
+      fr:
+        title: "Passer à la partie précédente ou suivante depuis la page de la partie"
+        body: "Quand vous ouvrez une partie depuis l'**Horaire** de votre ligue, deux flèches en haut de la page vous amènent maintenant à la partie précédente et à la partie suivante de la saison. Vous n'avez plus à revenir à l'horaire entre deux parties. Si vous avez entré des pointages sans les enregistrer, la page vous demande d'abord une confirmation. Quand vous revenez au calendrier, il montre le mois et le jour que vous avez quittés. Les marqueurs ont aussi les flèches."
+
+    - audience: managers
+      help: schedule-and-calendar
+      en:
         title: "The number of substitutes in the calendar on your phone"
         body: "On a phone, when you choose a day in your league's calendar, each game that needs substitutes now shows how many, beside the red flag. The number includes the goalies. Tap **Details** to see if one of them is a goalie."
       fr:
