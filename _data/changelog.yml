@@ -13,6 +13,15 @@
     - audience: managers
       help: schedule-and-calendar
       en:
+        title: "See the games of a day under the calendar on your phone"
+        body: "On a phone, open your league's **Schedule** and choose **Calendar**. When you choose a day, its games now show under the month, one per line, with the time and the two teams. A game that needs an action from you is in red. Tap a line to open the game, or tap **Details** to see the day with the menu of each game. Old links and bookmarks to the calendar now open the calendar, not the list."
+      fr:
+        title: "Voir les parties d'un jour sous le calendrier sur votre téléphone"
+        body: "Sur un téléphone, ouvrez l'**Horaire** de votre ligue et choisissez **Calendrier**. Quand vous choisissez un jour, ses parties s'affichent maintenant sous le mois, une par ligne, avec l'heure et les deux équipes. Une partie qui demande une action de votre part est en rouge. Touchez une ligne pour ouvrir la partie, ou touchez **Détails** pour voir le jour avec le menu de chaque partie. Les anciens liens et favoris vers le calendrier ouvrent maintenant le calendrier, et non la liste."
+
+    - audience: managers
+      help: schedule-and-calendar
+      en:
         title: "See how many substitutes each game still needs"
         body: "In your league's **Schedule**, the red label on a game now shows how many substitutes the game still needs, for example **2 substitutes needed**. When one of them is a goalie, the label says so: **3 substitutes, incl. 1 goalie**. The number counts only the spots that must be filled to reach your minimum number of players. You see it in the list, and in the calendar when you choose a day. Team captains see the number for their own team."
       fr:
