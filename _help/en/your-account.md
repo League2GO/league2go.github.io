@@ -11,12 +11,12 @@ You have **one League2GO account**, and it works for all your leagues. Understan
 
 ## How your league finds you
 
-There are no invitation links. Your league manager adds you by entering your **email address and cell phone number**, and your account is linked to the league when your login coordinates **exactly match** what the manager entered.
+Your league manager adds you by entering your **email address and cell phone number**, and League2GO sends you a message with **your own invitation link**. Sign up with that link, and your account is linked to the league. If you sign up without it, your account is linked when your login coordinates **exactly match** what the manager entered.
 
-That means:
+That means, if you sign up without the link:
 
 * **Sign up with the exact email and cell number your manager has on file.** Not your other email, not your work email from years ago: the exact ones.
-* If either one differs (a typo, an old address, a different number), the link is not made and you won't see your league.
+* If either one differs (a typo, an old address, a different number), your account is not linked and you won't see your league.
 
 Not sure what the manager entered? **Ask them.** They can read you the email and number they typed.
 
@@ -38,7 +38,7 @@ If you can log in but your league or schedule is missing, your account coordinat
 
 ## Resetting your password
 
-Password reset happens on the **website** at https://league2go.com. Use the "forgot password" link on the login page. <!-- TODO: verify exact link label -->
+Password reset happens on the **website** at https://league2go.com. Use the **Forgot password?** link on the login page.
 
 * The reset email can land in your **spam folder**.
 * The reset link is **time-limited**; use it soon after it arrives, or request a new one.
@@ -52,7 +52,7 @@ Once you are registered, **only you** can edit your contact info; your manager c
 
 ## Joining a second league
 
-Nothing to do on your side: give the new league's manager the **same email and cell number** you already use on League2GO. As soon as they add you, the league appears in your account, next to the others.
+Give the new league's manager the **same email and cell number** you already use on League2GO. As soon as they add you, League2GO shows you a **League invitation**: click **Accept** so that the league can see your contact information, or **This is not my league** if you do not know it.
 
 ## Related articles
 

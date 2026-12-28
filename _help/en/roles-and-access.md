@@ -41,7 +41,7 @@ Scorekeepers enter goals and update your statistics, live during the game or aft
 
 The person must first have a League2GO account of their own. Then, in the **Access** tab of your league settings, add their account as a manager or as a scorekeeper.
 
-{% include image.html src="help/access-tab.en.png" caption="League settings > Access tab: the managers list (the owner wears the crown), the scorekeepers list and the referees list, each with what the role can do and its add button." %}
+{% include image.html src="help/access-tab.en.png" caption="League settings > Access tab: the managers list (the owner carries the Owner label), the scorekeepers list and the referees list, each with what the role can do and its add button." %}
 
 If the person doesn't have an account yet, ask them to sign up at [league2go.com](https://league2go.com) first.
 
@@ -51,7 +51,7 @@ Give each manager, captain and scorekeeper their own account instead of sharing 
 
 ## Transferring league ownership
 
-To hand your league over to a new owner, go to the **Access** tab of your league settings and use the transfer ownership option. The new owner must already have a League2GO account. The operation cannot be reversed by the previous owner.
+To hand your league over to a new owner, go to the **Access** tab of your league settings, open the ⋮ menu beside your name, and choose **Transfer ownership**. The new owner must already be a manager of the league: add them as a manager first. The operation cannot be reversed by the previous owner.
 
 {% include image.html src="help/access-transfer-ownership-dialog.en.png" caption="The transfer-ownership confirmation dialog: the irreversible-action warning, the league name to retype, and the new owner's email." %}
 

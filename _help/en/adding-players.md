@@ -11,15 +11,15 @@ redirect_from:
 ---
 This guide explains how to add players to your league, how they get access to their schedule, and how to make their onboarding smooth.
 
-## How joining works: there is no invite link
+## How joining works: the invitation is automatic
 
 Understanding this model is the key to a smooth start for every player:
 
-* When you add a player, you enter their **email address and cell number**. League2GO automatically sends them a welcome message inviting them to register; you never need to create or share an invite link.
-* The player then creates their own account at [league2go.com](https://league2go.com) using the **exact same email address and cell number** you entered. This match is what links their account to your league.
+* When you add a player, you enter their **email address and cell number**. League2GO automatically sends them a message with a personal link to register, or to see the invitation if they already have an account; you never need to create or share an invite link.
+* The player then creates their own account with that link, and the account is linked to your league. A player who goes directly to [league2go.com](https://league2go.com) must use the **exact same email address and cell number** you entered: this match is then what links their account.
 * One account is enough for everything: a person uses the same League2GO account to be a player, substitute, captain or manager in any number of leagues.
 
-If the player signs up with a different email or phone number than the one you typed, their account will not be linked to your league and they will not see the schedule.
+If the player signs up without the link and with a different email or phone number than the one you typed, their account will not be linked to your league and they will not see the schedule.
 
 ## Adding a player to a team
 

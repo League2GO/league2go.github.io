@@ -27,7 +27,7 @@ Chaque partie possède un onglet **Résultats**. À partir de celui-ci, saisisse
 
 Les administrateurs de la ligue peuvent saisir les résultats, et vous pouvez aussi donner à quelqu'un le rôle de **marqueur** pour qu'il saisisse les résultats sans autres droits de gestion (voir [rôles et accès](/roles-et-acces/#ajouter-un-gestionnaire-ou-un-marqueur)).
 
-Pour noter les statistiques sur papier pendant la partie, exportez d'abord l'alignement en CSV (voir [jour de partie](/jour-de-partie/)).
+Pour noter les statistiques sur papier pendant la partie, exportez d'abord l'alignement vers Excel (voir [jour de partie](/jour-de-partie/)).
 
 ## Classement et bris d'égalité
 

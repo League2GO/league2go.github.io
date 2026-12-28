@@ -15,7 +15,7 @@ When your league charges you a season fee, it appears **at the top of your sched
 
 {% include image.html src="help/player-pay-schedule-fee.en.png" caption="The player's schedule with the season fee due at the top; tapping the row opens the payment page." %}
 
-Tap the fee to see its details (the amount, and the due date and note if your league added them), then tap **Pay now**, enter your credit card information, and tap **Pay**.
+Tap the fee to see its details (the amount, and the due date and note if your league added them), then tap **Make a payment**, enter your credit card information, and tap **Pay**.
 
 {% include image.html src="help/player-pay-card-form.en.png" caption="The pay window opened from the season fee: the amount, the credit card entry form, and the Pay button; Stripe processes the charge." %}
 

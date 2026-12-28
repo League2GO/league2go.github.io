@@ -21,28 +21,31 @@ Si vos parties sont hebdomadaires, utilisez l'option **Répéter l'horaire des p
 
 ## Lire le calendrier
 
-Des codes de couleur permettent de distinguer les parties en un coup d'œil :
+Chaque jour affiche l'heure de ses parties, ou leur nombre quand les heures n'entrent pas. Des couleurs permettent de distinguer les parties en un coup d'œil:
 
-* **Bleu** : les parties à venir.
-* **Rouge** : une partie à venir où il manque encore un joueur, ou une partie passée dont le pointage reste à entrer.
-* **Gris** : les parties complétées et les pratiques.
+* **Rouge, avec une icône d'avertissement**: une partie à venir où il manque encore un joueur, ou une partie passée dont le pointage reste à saisir.
+* **Gris**: les parties et les pratiques déjà jouées.
+* **Heures en noir, ou nombre en bleu**: les autres parties à venir.
 
-{% include image.html src="help/schedule-color-codes.fr.png" caption="Les codes de couleur du calendrier mensuel : les parties à venir portent un accent bleu, une partie passée sans résultats est en rouge, et les parties complétées deviennent grises avec le pointage final." %}
+{% include image.html src="help/schedule-color-codes.fr.png" caption="Le calendrier mensuel avec les parties du jour choisi à côté: une partie complétée montre son pointage final, et une partie passée dont le pointage reste à saisir est marquée en rouge." %}
 
-Pour voir le détail d'une partie, cliquez sur la partie dans le calendrier. C'est de là que les gestionnaires effectuent les actions du jour de partie (voir [jour de partie](/jour-de-partie/)).
+Pour voir le détail d'une partie, cliquez sur son jour dans le calendrier, puis sur la partie dans la liste à côté. C'est de là que les gestionnaires effectuent les actions du jour de partie (voir [jour de partie](/jour-de-partie/)).
 
 ## Déplacer une partie
 
-À partir du calendrier de la ligue, vous pouvez modifier l'**heure de début et de fin** d'une partie, ses équipes, son lieu et son type (partie ou pratique). Ce qui ne change pas, c'est le **jour** : une partie reste au jour où elle a été créée.
+Pour changer l'**heure de début et de fin** d'une partie, ses équipes ou son lieu, choisissez **Modifier la partie** dans le menu ⋮ de la partie, à partir du calendrier de la ligue ou de la page de la partie.
 
-Pour déplacer une partie à un autre jour :
+Pour déplacer une partie à un autre jour:
 
-1. **Supprimez la partie** à partir du calendrier de la ligue, **avant son heure de début**. Le crédit de partie vous est automatiquement remboursé.
-2. **Créez une nouvelle partie** à la nouvelle date et heure.
+1. Choisissez **Déplacer** dans le même menu.
+2. Choisissez la nouvelle date, les heures et le lieu. Laissez **Aviser les joueurs et les arbitres de la nouvelle date** coché pour leur envoyer un message.
+3. Cliquez sur **Enregistrer la nouvelle date**.
+
+La partie garde son crédit et les absences déjà déclarées. Une partie peut être déplacée d'au plus un mois: pour la déplacer plus loin, supprimez-la **avant son heure de début**, ce qui vous rend le crédit, puis créez une nouvelle partie.
 
 ## Parties annulées
 
-La même règle s'applique à une partie annulée (mauvais temps, aréna fermé, congé) : supprimez-la avant son heure de début et le crédit est remboursé. Si la partie est remise, créez une nouvelle partie à la nouvelle date.
+Quand une partie est annulée (mauvais temps, aréna fermé, congé), supprimez-la avant son heure de début et le crédit est remboursé. Si elle est remise à un autre jour, déplacez-la plutôt.
 
 Notez que la suppression d'une partie n'avertit pas les joueurs par elle-même; utilisez la [messagerie](/messagerie/) pour les informer de l'annulation.
 

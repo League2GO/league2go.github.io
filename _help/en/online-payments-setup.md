@@ -55,9 +55,9 @@ In the Payment settings, set the price substitutes pay to play. <!-- TODO: verif
 
 When a substitute accepts a spot in a game, a window asks them to confirm the payment. The first time, they enter their credit card; after that, the saved card makes it one tap. If they choose to pay later, they can reopen the payment form from the game page, or pay you cash at the game.
 
-You can see paid and unpaid amounts on each game page. In **Billing & Payments**, an unpaid substitution appears as a fee in red; once it is paid, the balance returns to zero and turns green. Nothing to track by hand.
+You can see paid and unpaid amounts on each game page. In **Billing & Payments**, an unpaid substitution appears as a fee in red; once it is paid, the balance returns to zero. Nothing to track by hand.
 
-{% include image.html src="help/payment-billing-substitutes.en.png" caption="The substitute billing view: each substitute's unpaid game amounts in red, with the collected total in green." %}
+{% include image.html src="help/payment-billing-substitutes.en.png" caption="The substitute billing view: each substitute's unpaid game amounts in red, with the total collected beside the amount to be received." %}
 
 For the substitute's point of view, see [paying online as a player](/player-payments-guide/).
 
@@ -73,7 +73,7 @@ Enter the revenue you want the league to receive; the amount charged to each pla
 
 Each player then sees the fee at the top of their schedule, on the website and in the mobile app, and pays it by credit card. As payments come in, the **Billing & Payments** screen shows each player's status, updated automatically.
 
-{% include image.html src="help/payment-billing-season-fee-tracking.en.png" caption="The season-fee tracking list: players marked as paid carry the green check with the paid-on date, unpaid players still show their fee pending in red." %}
+{% include image.html src="help/payment-billing-season-fee-tracking.en.png" caption="The season-fee tracking list: a paid fee carries a green badge with its date, and players who have not paid still show their balance in red." %}
 
 ## Refunds
 

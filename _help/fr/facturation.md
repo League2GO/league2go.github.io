@@ -11,9 +11,9 @@ La facturation est le registre de la ligue : ce que chaque joueur doit et a pay�
 
 ## Enregistrer le frais de saison
 
-Commencez par enregistrer un **frais de saison**. Ce frais est ajouté à tous les joueurs de la saison. La balance de chaque joueur indique où il en est : **verte** quand le joueur ne doit rien, **rouge** lorsqu'il doit encore de l'argent.
+Commencez par enregistrer un **frais de saison**. Ce frais est ajouté à tous les joueurs de la saison. La balance de chaque joueur indique où il en est : **noire** quand le joueur ne doit rien, **rouge** lorsqu'il doit encore de l'argent.
 
-{% include image.html src="help/billing-player-balances.fr.png" caption="La page de facturation de la ligue : chaque joueur avec sa balance (rouge quand il doit encore de l'argent, verte quand son compte est en règle), avec le sélecteur de saison et l'action de frais de saison au-dessus de la liste." %}
+{% include image.html src="help/billing-player-balances.fr.png" caption="La page de facturation de la ligue : chaque joueur avec sa balance (rouge quand il doit encore de l'argent, noire quand son compte est en règle), avec le sélecteur de saison et l'action de frais de saison au-dessus de la liste." %}
 
 ## Enregistrer des transactions par joueur
 
@@ -26,7 +26,7 @@ Utilisez le menu à droite de chaque joueur pour enregistrer des transactions in
 
 {% include image.html src="help/billing-transaction-types.fr.png" caption="Enregistrement d'une transaction sur un joueur : la liste des types explique chacun des quatre types (frais, paiement, remboursement et crédit) et son effet sur la balance du joueur." %}
 
-Pour enregistrer une transaction pour **tous les joueurs en même temps**, utilisez le bouton **« Enregistrer une transaction »** dans le menu, en haut du tableau : utile, par exemple, lorsqu'une partie est annulée.
+Pour enregistrer une transaction pour **tous les joueurs en même temps**, utilisez le bouton **« Enregistrer une transaction »** en haut de la page : utile, par exemple, lorsqu'une partie est annulée.
 
 ## Faire le suivi des soldes
 

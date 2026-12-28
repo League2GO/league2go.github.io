@@ -9,16 +9,16 @@ description: "Gérez une ligue de joueurs de moins de 18 ans : ajoutez les enfan
 
 Une ligue mineure est une ligue dont les joueurs ont moins de 18 ans. Les enfants n'ont pas de compte; ce sont leurs parents qui en ont un. League2GO écrit aux parents, les parents répondent pour leur enfant, et une ligue mineure ne dépense jamais de crédit de partie.
 
-## Choisir la clientèle « Jeunes »
+## Choisir l'audience « Jeunes »
 
-**Clientèle** est l'un des champs que vous remplissez à la [création de votre ligue](/creer-votre-ligue/), à côté du sport et du type de ligue. Choisissez **Jeunes** et la ligue change de forme :
+**Audience** est l'un des champs que vous remplissez à la [création de votre ligue](/creer-votre-ligue/), à côté du sport et du type de ligue. Choisissez **Jeunes** et la ligue change de forme :
 
 * Les joueurs sont inscrits sans adresse courriel ni numéro de cellulaire à eux.
 * Chaque joueur porte une liste de **parents**, et ce sont les parents qui ont un compte.
 * Céduler une partie ne coûte aucun [crédit de partie](/prix-et-credits-de-partie/).
 * Les pratiques ont aussi leur place au calendrier : cochez **Ceci est une pratique** en ajoutant une partie.
 
-Vous choisissez la clientèle au moment de créer la ligue. Le type de ligue (équipes fixes ou pick-up) et le sport sont des choix distincts; consultez [types de ligue](/types-de-ligue/).
+Vous choisissez l'audience au moment de créer la ligue. Le type de ligue (équipes fixes ou pick-up) et le sport sont des choix distincts; consultez [types de ligue](/types-de-ligue/).
 
 ## Ajouter un enfant et ses parents
 

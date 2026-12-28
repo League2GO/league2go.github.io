@@ -25,7 +25,7 @@ League2GO notifies you about substitution requests, absences, messages and game 
 
 ## Game reminders
 
-Your league can send an automatic reminder before each game. The league manager configures it (including how many days before the game it is sent) in the **Notifications** tab of the league settings. Regular players and substitutes who accepted a replacement receive the reminder through their preferred channel.
+Your league can send an automatic reminder before each game. The league manager configures it (including how many hours before the game it is sent) in the **Notifications** tab of the league settings. Regular players and substitutes who accepted a replacement receive the reminder through their preferred channel.
 
 {% include image.html src="help/notifications-league-reminders.en.png" caption="League settings > Notifications: enable game reminders and choose how many hours before each game players are notified." %}
 

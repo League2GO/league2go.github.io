@@ -54,7 +54,7 @@ See [managing substitutes](/managing-substitutes/) and, to understand how the au
 
 ## 6. Create your schedule
 
-From the league calendar, click Add and enter the game information. If your games are weekly, use the repeat option to create multiple games with the same parameters in one step. Each game uses one game credit; if you run out, you can purchase more by logging in **on the website**. Purchasing game credits is not possible in the app. See [pricing and game credits](/pricing-and-game-credits/).
+From the league calendar, click Add game and enter the game information. If your games are weekly, use the repeat option to create multiple games with the same parameters in one step. Each game uses one game credit; if you run out, you can purchase more by logging in **on the website**. Purchasing game credits is not possible in the app. See [pricing and game credits](/pricing-and-game-credits/).
 
 {% include image.html src="help/schedule-calendar.en.png" caption="The league calendar" %}
 

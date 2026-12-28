@@ -11,7 +11,7 @@ League2GO offre deux modèles pour savoir qui sera présent à une partie.
 
 ## Par défaut : les joueurs déclarent leurs absences
 
-Par défaut, les joueurs réguliers sont **présumés présents** à leurs parties. Un joueur qui ne peut pas se présenter déclare une absence avec le bouton vert/rouge de la partie, et c'est une absence déclarée qui peut déclencher une [recherche de remplaçants](/recherche-de-remplacants/).
+Par défaut, les joueurs réguliers sont **présumés présents** à leurs parties. Un joueur qui ne peut pas se présenter déclare une absence avec le bouton **Déclarer une absence** de la partie, et c'est une absence déclarée qui peut déclencher une [recherche de remplaçants](/recherche-de-remplacants/).
 
 Ce modèle convient à la plupart des ligues : la présence est la norme, et seules les exceptions demandent une action des joueurs.
 
@@ -23,7 +23,7 @@ Certaines ligues préfèrent l'inverse : ne compter sur aucun joueur tant qu'il 
 
 Choisissez ce modèle si vos présences sont imprévisibles (par exemple lorsque le silence d'un joueur signifie plus souvent « je ne viens pas » que « je viens ») et que vous préférez relancer des confirmations plutôt que de découvrir des absences au moment de la partie.
 
-{% include image.html src="help/presence-confirmation-request.fr.png" caption="Avec la confirmation de présence activée, la page de la partie demande au joueur de confirmer à l'approche de la partie : « Je serai présent » en vert ou « Je ne serai pas présent » en rouge." %}
+{% include image.html src="help/presence-confirmation-request.fr.png" caption="Avec la confirmation de présence activée, la page de la partie demande au joueur de confirmer à l'approche de la partie : « Je serai là » ou « Je ne serai pas là »." %}
 
 ## Activer le mode confirmation
 
@@ -31,7 +31,7 @@ La confirmation de présence est **optionnelle** et est activée ligue par ligue
 
 ## Ce que les joueurs voient
 
-* **Mode par défaut** : le joueur voit la partie avec le bouton vert/rouge et n'agit que pour déclarer (ou annuler) une absence.
+* **Mode par défaut** : le joueur voit la partie avec le bouton **Déclarer une absence** et n'agit que pour déclarer (ou annuler) une absence.
 * **Mode confirmation** : le joueur est invité à confirmer sa présence à chaque partie ; les gestionnaires peuvent voir qui a confirmé et qui n'a pas encore répondu. <!-- TODO: vérifier comment les confirmations sans réponse sont affichées aux gestionnaires -->
 
 Pour le côté joueur des absences et des parties, consultez le [guide du joueur](/guide-du-joueur/).

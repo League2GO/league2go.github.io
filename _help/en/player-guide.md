@@ -34,7 +34,7 @@ If you are a substitute in a league, you receive a substitution request when a p
 * You can accept or decline directly from the notification, or from the notifications section of the app.
 * If the spot has already been filled by the time you answer, you keep your place in line for the next request.
 
-{% include image.html src="help/player-substitute-request.en.png" caption="A substitution request: the game details with the green Join this game and red Decline buttons." %}
+{% include image.html src="help/player-substitute-request.en.png" caption="A substitution request: the team, the position, and the Join this game and Refuse game buttons." %}
 
 ## Your profile
 

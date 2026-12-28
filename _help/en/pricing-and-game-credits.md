@@ -33,6 +33,6 @@ See [roles and access](/roles-and-access/#transferring-league-ownership) for how
 
 ## Deleting a game refunds its credit
 
-If you delete a game **before its start time**, its credit is automatically returned to your balance. This is also how you "reschedule" a game: delete it, then create a new one at the new date. See [schedule and calendar](/schedule-and-calendar/#moving-or-rescheduling-a-game).
+If you delete a game **before its start time**, its credit is automatically returned to your balance. To move a game to another day, reschedule it instead: it keeps its credit. See [schedule and calendar](/schedule-and-calendar/#moving-or-rescheduling-a-game).
 
 Questions? Contact us at [info@league2go.com](mailto:info@league2go.com).
