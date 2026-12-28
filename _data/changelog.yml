@@ -10,6 +10,15 @@
 
 - week: 2026-12-28
   entries:
+    - audience: everyone
+      help: game-day
+      en:
+        title: "A clearer game page on your phone"
+        body: "On a phone, the game page now shows the weekday, the date and the time together, and team names are never cut. If you do not play in a game, a card at the top says so. When your spot is still free, the card has the button **I'll be there after all**."
+      fr:
+        title: "Une page de partie plus claire sur votre téléphone"
+        body: "Sur un téléphone, la page d'une partie montre maintenant le jour, la date et l'heure ensemble, et les noms des équipes ne sont plus coupés. Si vous ne jouez pas une partie, une carte en haut de la page le dit. Quand votre place est encore libre, la carte a le bouton **Finalement, je serai là**."
+
     - audience: managers
       help: results-standings-statistics
       en:
