@@ -11,15 +11,15 @@ redirect_from:
 ---
 Ce guide explique comment ajouter des joueurs à votre ligue, comment ils obtiennent l'accès à leur calendrier et comment rendre leur arrivée fluide.
 
-## Comment ça fonctionne : il n'y a pas de lien d'invitation
+## Comment ça fonctionne: l'invitation est automatique
 
 Comprendre ce modèle est la clé d'un démarrage sans accroc pour chaque joueur :
 
-* Lorsque vous ajoutez un joueur, vous entrez son **adresse courriel et son numéro de cellulaire**. League2GO lui envoie automatiquement un message de bienvenue l'invitant à s'enregistrer : vous n'avez jamais de lien d'invitation à créer ou à partager.
-* Le joueur crée ensuite lui-même son compte sur [league2go.com](https://league2go.com) avec **exactement la même adresse courriel et le même numéro de cellulaire** que vous avez entrés. C'est cette correspondance qui lie son compte à votre ligue.
+* Lorsque vous ajoutez un joueur, vous entrez son **adresse courriel et son numéro de cellulaire**. League2GO lui envoie automatiquement un message avec un lien personnel pour s'enregistrer, ou pour voir l'invitation s'il a déjà un compte: vous n'avez jamais de lien d'invitation à créer ou à partager.
+* Le joueur crée ensuite lui-même son compte avec ce lien, et le compte est lié à votre ligue. Un joueur qui va directement sur [league2go.com](https://league2go.com) doit utiliser **exactement la même adresse courriel et le même numéro de cellulaire** que vous avez entrés: c'est alors cette correspondance qui lie son compte.
 * Un seul compte suffit pour tout : une personne utilise le même compte League2GO pour être joueur, remplaçant, capitaine ou gestionnaire dans plusieurs ligues.
 
-Si le joueur s'inscrit avec un courriel ou un numéro différent de celui que vous avez saisi, son compte ne sera pas lié à votre ligue et il ne verra pas le calendrier.
+Si le joueur s'inscrit sans le lien et avec un courriel ou un numéro différent de celui que vous avez saisi, son compte ne sera pas lié à votre ligue et il ne verra pas le calendrier.
 
 ## Ajouter un joueur à une équipe
 

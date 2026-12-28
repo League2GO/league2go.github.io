@@ -11,12 +11,12 @@ Vous avez **un seul compte League2GO**, et il fonctionne pour toutes vos ligues.
 
 ## Comment votre ligue vous trouve
 
-Il n'y a pas de lien d'invitation. Votre gestionnaire de ligue vous ajoute en entrant votre **adresse courriel et votre numéro de cellulaire**, et votre compte est lié à la ligue lorsque vos coordonnées de connexion **correspondent exactement** à ce que le gestionnaire a entré.
+Votre gestionnaire de ligue vous ajoute en entrant votre **adresse courriel et votre numéro de cellulaire**, et League2GO vous envoie un message avec **votre propre lien d'invitation**. Inscrivez-vous avec ce lien, et votre compte est lié à la ligue. Si vous vous inscrivez sans ce lien, votre compte est lié lorsque vos coordonnées de connexion **correspondent exactement** à ce que le gestionnaire a entré.
 
-Concrètement :
+Concrètement, si vous vous inscrivez sans le lien:
 
 * **Inscrivez-vous avec le courriel et le numéro de cellulaire exacts que votre gestionnaire a au dossier.** Pas votre autre courriel, pas votre vieux courriel de travail : exactement ceux-là.
-* Si l'un des deux diffère (une faute de frappe, une ancienne adresse, un autre numéro), le lien ne se fait pas et vous ne verrez pas votre ligue.
+* Si l'un des deux diffère (une faute de frappe, une ancienne adresse, un autre numéro), votre compte n'est pas lié et vous ne verrez pas votre ligue.
 
 Vous ne savez pas ce que le gestionnaire a entré ? **Demandez-lui.** Il peut vous lire le courriel et le numéro qu'il a tapés.
 

@@ -11,12 +11,12 @@ You have **one League2GO account**, and it works for all your leagues. Understan
 
 ## How your league finds you
 
-There are no invitation links. Your league manager adds you by entering your **email address and cell phone number**, and your account is linked to the league when your login coordinates **exactly match** what the manager entered.
+Your league manager adds you by entering your **email address and cell phone number**, and League2GO sends you a message with **your own invitation link**. Sign up with that link, and your account is linked to the league. If you sign up without it, your account is linked when your login coordinates **exactly match** what the manager entered.
 
-That means:
+That means, if you sign up without the link:
 
 * **Sign up with the exact email and cell number your manager has on file.** Not your other email, not your work email from years ago: the exact ones.
-* If either one differs (a typo, an old address, a different number), the link is not made and you won't see your league.
+* If either one differs (a typo, an old address, a different number), your account is not linked and you won't see your league.
 
 Not sure what the manager entered? **Ask them.** They can read you the email and number they typed.
 
