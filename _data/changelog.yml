@@ -11,6 +11,15 @@
 - week: 2026-12-28
   entries:
     - audience: managers
+      help: roles-and-access
+      en:
+        title: "Managers, scorekeepers and referees on one screen"
+        body: "In **Settings**, the access screen is shorter. Each list has its own **Add** button, and each person has a **⋯** menu with the actions. The owner of the league finds **Transfer ownership** in the menu of their own row."
+      fr:
+        title: "Gestionnaires, marqueurs et arbitres sur un seul écran"
+        body: "Dans les **Paramètres**, l'écran des accès est plus court. Chaque liste a son bouton **Ajouter**, et chaque personne a un menu **⋯** avec les actions. Le propriétaire de la ligue trouve **Transférer la propriété** dans le menu de sa propre ligne."
+
+    - audience: managers
       help: pricing-and-game-credits
       en:
         title: "Type the number of games that you want to buy"
