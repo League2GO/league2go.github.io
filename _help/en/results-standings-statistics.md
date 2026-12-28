@@ -13,9 +13,9 @@ League2GO tracks game results, team standings, and player statistics. Everything
 
 ## Configuring what gets recorded
 
-In the **Results** tab of your league settings, choose the information that is entered for each game. This determines how detailed your standings and statistics are. For example, you can choose to record penalties, goal times, and faceoffs.
+In the **Game Results** tab of your league settings, choose the information that is entered for each game. This determines how detailed your standings and statistics are. For example, you can choose to record penalties, goal times, and faceoffs.
 
-{% include image.html src="help/results-settings.en.png" caption="League settings > Results: the configurable result and statistic fields (detailed goal information, penalties and per-player statistics), each with its own enable toggle." %}
+{% include image.html src="help/results-settings.en.png" caption="League settings > Game Results: the configurable result and statistic fields (detailed goal information, penalties and per-player statistics), each with its own enable toggle." %}
 
 Then, in the **Statistics** tab of your league settings, decide which statistics are displayed to your players. If you prefer to keep this information for managers only, disable the display of statistics to players.
 
@@ -27,7 +27,7 @@ Each game has a **Results** tab. From there, enter the score, goals, penalties, 
 
 League administrators can enter results, and you can also give someone the **scorekeeper** role so they can enter results without other management rights. See [roles and access](/roles-and-access/#adding-a-manager-or-a-scorekeeper).
 
-To collect statistics on paper during the game, export the lineup to CSV first. See [game day](/game-day/).
+To collect statistics on paper during the game, export the lineup to Excel first. See [game day](/game-day/).
 
 ## Standings and tiebreakers
 

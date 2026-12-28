@@ -54,7 +54,7 @@ Consultez [gérer les remplaçants](/gerer-les-remplacants/) et, pour comprendre
 
 ## 6. Créer votre calendrier
 
-À partir du calendrier de la ligue, cliquez sur Ajouter et entrez l'information de la partie. Si vos parties sont hebdomadaires, utilisez l'option de répétition pour créer plusieurs parties avec les mêmes paramètres en une seule étape. Chaque partie utilise un crédit de partie; si vous n'en avez plus, vous pouvez en acheter en vous connectant **sur le site web**; l'achat de crédits de partie n'est pas possible dans l'application. Consultez [prix et crédits de partie](/prix-et-credits-de-partie/).
+À partir du calendrier de la ligue, cliquez sur Ajouter une partie et entrez l'information de la partie. Si vos parties sont hebdomadaires, utilisez l'option de répétition pour créer plusieurs parties avec les mêmes paramètres en une seule étape. Chaque partie utilise un crédit de partie; si vous n'en avez plus, vous pouvez en acheter en vous connectant **sur le site web**; l'achat de crédits de partie n'est pas possible dans l'application. Consultez [prix et crédits de partie](/prix-et-credits-de-partie/).
 
 {% include image.html src="help/schedule-calendar.fr.png" caption="Le calendrier de la ligue" %}
 

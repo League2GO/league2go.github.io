@@ -38,7 +38,7 @@ Si vous pouvez vous connecter mais que votre ligue ou votre horaire est absent, 
 
 ## Réinitialiser votre mot de passe
 
-La réinitialisation du mot de passe se fait sur le **site web** à https://league2go.com : utilisez le lien « mot de passe oublié » sur la page de connexion. <!-- TODO: verify exact link label -->
+La réinitialisation du mot de passe se fait sur le **site web** à https://league2go.com : utilisez le lien **Mot de passe oublié?** sur la page de connexion.
 
 * Le courriel de réinitialisation peut tomber dans vos **indésirables**.
 * Le lien de réinitialisation a une **durée limitée** : utilisez-le rapidement, ou demandez-en un nouveau.
@@ -52,7 +52,7 @@ Une fois inscrit, **vous seul** pouvez modifier vos coordonnées; votre gestionn
 
 ## Joindre une deuxième ligue
 
-Rien à faire de votre côté : donnez au gestionnaire de la nouvelle ligue le **même courriel et le même numéro de cellulaire** que vous utilisez déjà sur League2GO. Dès qu'il vous ajoute, la ligue apparaît dans votre compte, à côté des autres.
+Donnez au gestionnaire de la nouvelle ligue le **même courriel et le même numéro de cellulaire** que vous utilisez déjà sur League2GO. Dès qu'il vous ajoute, League2GO vous montre une **Invitation d'une ligue**: cliquez sur **Accepter** pour que la ligue voie vos coordonnées, ou sur **Ce n'est pas ma ligue** si vous ne la connaissez pas.
 
 ## Articles reliés
 

@@ -16,7 +16,7 @@ To send a message, open your league and go to **More** > **Messages**. Write you
 * **A team**: information relevant to one roster only.
 * **The players of a game**: ideal for a venue change or a cancellation notice for that game.
 
-{% include image.html src="help/messaging-new-message-recipients.en.png" caption="The Messages screen's new-message form: check who receives it under To (everyone in the league, team captains and more), or pick regulars and substitutes team by team." %}
+{% include image.html src="help/messaging-new-message-recipients.en.png" caption="The Messages screen's new-message form: check who receives it under To (everyone in the league, team captains and more), or choose regulars and substitutes under Players, for the whole league or, from All teams, team by team." %}
 
 ## How players receive messages
 
@@ -32,7 +32,7 @@ If a player says they didn't get your message, have them check their notificatio
 
 Besides one-way messages, League2GO offers a chat where players can talk with each other in the app.
 
-* Admins choose the chat scope in **Settings** > **Instant messaging**: **Chat for the league**, **Chat for teams**, or both.
+* Admins choose the chat scope in **Settings** > **Chat**: **League chat**, **Team chats**, or both.
 * Messages can include text and pictures.
 
 For automated communication (game reminders, absence and substitution notices), see [notifications and reminders](/notifications/).

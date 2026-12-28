@@ -34,7 +34,7 @@ Vous pouvez configurer une **couleur d'équipe** pour facilement reconnaître l'
 
 ## Nombre cible de joueurs par position
 
-Dans l'onglet **Général** des paramètres de votre ligue, activez le paramètre **« Spécifier le nombre cible de joueurs par équipe »** et configurez une cible pour chaque position. Ce paramètre contrôle deux comportements :
+Dans l'onglet **Général** des paramètres de votre ligue, activez le paramètre **« Spécifiez le nombre cible de joueurs par équipe »** et configurez une cible pour chaque position. Ce paramètre contrôle deux comportements :
 
 * **Le déclenchement des recherches de remplaçants.** Une recherche démarre seulement quand l'équipe est sous sa cible : si le nombre de joueurs d'une position atteint déjà la cible configurée, une absence ne déclenche pas de recherche, et aucun remplaçant n'est contacté pour une position déjà comblée. Utilisez ce paramètre si vous ne voulez pas que chaque absence soit remplacée automatiquement.
 * **Compléter les alignements des équipes incomplètes.** Si une équipe compte moins de joueurs réguliers que la cible, League2GO ajoute automatiquement des emplacements à combler pour les joueurs manquants lorsque la recherche de remplaçants démarre pour une partie, et les comble avec les remplaçants de votre ligue. Vous pouvez ainsi avoir une équipe qui n'a pas un alignement complet de joueurs réguliers.

@@ -21,28 +21,31 @@ If your games are weekly, use the **Repeat game schedule** option to automatical
 
 ## Reading the calendar
 
-Color codes help you distinguish games at a glance:
+Each day shows the times of its games, or how many there are when the times do not fit. Colors help you distinguish games at a glance:
 
-* **Blue**: upcoming games.
-* **Red**: an upcoming game still missing a player, or a past game waiting for its score.
-* **Gray**: completed games and practices.
+* **Red, with a warning icon**: an upcoming game still missing a player, or a past game waiting for its score.
+* **Gray**: games and practices already played.
+* **Black times, or a blue count**: the other upcoming games.
 
-{% include image.html src="help/schedule-color-codes.en.png" caption="The month calendar's color codes: upcoming games carry a blue accent, a past game still waiting for its score is red, and completed games turn gray with the final score inline." %}
+{% include image.html src="help/schedule-color-codes.en.png" caption="The month calendar with the selected day's games beside it: a completed game shows its final score, and a past game still waiting for its score is marked in red." %}
 
-To see a game's details, click the game in the calendar. Managers run game-day actions from there. See [game day](/game-day/).
+To see a game's details, click its day in the calendar, then the game in the list beside it. Managers run game-day actions from there. See [game day](/game-day/).
 
 ## Moving or rescheduling a game
 
-From the league calendar, you can edit a game's **start and end time**, its teams, its location and its type (game or practice). What cannot change is the **day**: a game stays on the calendar day it was created on.
+To change a game's **start and end time**, its teams or its location, choose **Edit game** in the game's ⋮ menu, from the league calendar or the game's page.
 
 To move a game to another day:
 
-1. **Delete the game** from the league calendar, **before its start time**. The game credit is automatically returned to you.
-2. **Create a new game** at the new date and time.
+1. Choose **Reschedule** in the same menu.
+2. Pick the new date, times and location. Leave **Notify players and referees of the new date** checked to send them a message.
+3. Click **Save new date**.
+
+The game keeps its credit and the absences already declared. A game can be moved by at most one month: to move it further, delete it **before its start time**, which returns the credit, and create a new game.
 
 ## Cancelled or rained-out games
 
-The same rule applies to a cancelled game (bad weather, arena closed, holiday): delete it before its start time and the credit is refunded. If the game is rescheduled, create a new game at the new date.
+When a game is cancelled (bad weather, arena closed, holiday), delete it before its start time and the credit is refunded. If it will be played on another day, reschedule it instead.
 
 Note that deleting a game does not notify players by itself; use [messaging](/messaging/) to tell them about the cancellation.
 

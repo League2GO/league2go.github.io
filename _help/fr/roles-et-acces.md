@@ -4,17 +4,17 @@ lang: fr
 localization: roles-and-access
 category: managers
 order: 90
-description: "Ce que chaque rôle peut faire, comment partager la gestion de la ligue et comment transférer la possession."
+description: "Ce que chaque rôle peut faire, comment partager la gestion de la ligue et comment transférer la propriété."
 redirect_from:
   - /marqueurs/
 ---
-League2GO vous permet de partager le travail de gestion d'une ligue. Ce guide explique ce que chaque rôle peut faire, comment accorder les accès et ce qu'il faut savoir avant de transférer la possession de votre ligue.
+League2GO vous permet de partager le travail de gestion d'une ligue. Ce guide explique ce que chaque rôle peut faire, comment accorder les accès et ce qu'il faut savoir avant de transférer la propriété de votre ligue.
 
 ## Les rôles en un coup d'œil
 
 ### Propriétaire
 
-Chaque ligue a exactement un propriétaire : la personne qui l'a créée (ou qui l'a reçue par un transfert de possession). Le propriétaire peut faire tout ce qu'un gestionnaire peut faire, en plus de :
+Chaque ligue a exactement un propriétaire : la personne qui l'a créée (ou qui l'a reçue par un transfert de propriété). Le propriétaire peut faire tout ce qu'un gestionnaire peut faire, en plus de :
 
 * **Acheter des crédits de partie** : seul le propriétaire peut acheter des crédits, et seulement sur le site web [league2go.com](https://league2go.com) (voir [prix et crédits de partie](/prix-et-credits-de-partie/#acheter-des-crédits-de-partie)).
 * **Transférer la ligue** à un nouveau propriétaire.
@@ -41,7 +41,7 @@ Les marqueurs inscrivent le pointage et mettent à jour vos statistiques, en tem
 
 La personne doit d'abord avoir son propre compte League2GO. Ensuite, dans l'onglet **Accès** des paramètres de votre ligue, ajoutez son compte en tant que gestionnaire ou en tant que marqueur.
 
-{% include image.html src="help/access-tab.fr.png" caption="Paramètres de la ligue > onglet Accès : la liste des gestionnaires (le propriétaire porte la couronne), celle des marqueurs et celle des arbitres, chacune avec ce que le rôle permet et son bouton d'ajout." %}
+{% include image.html src="help/access-tab.fr.png" caption="Paramètres de la ligue > onglet Accès : la liste des gestionnaires (le propriétaire porte l'étiquette Propriétaire), celle des marqueurs et celle des arbitres, chacune avec ce que le rôle permet et son bouton d'ajout." %}
 
 Si la personne n'a pas encore de compte, demandez-lui de s'inscrire d'abord sur [league2go.com](https://league2go.com).
 
@@ -49,11 +49,11 @@ Si la personne n'a pas encore de compte, demandez-lui de s'inscrire d'abord sur 
 
 Donnez à chaque gestionnaire, capitaine et marqueur son propre compte plutôt que de partager un même identifiant. Les comptes individuels permettent à chacun de recevoir ses propres notifications et de conserver ses propres coordonnées, et vous pouvez les ajouter ou les retirer de l'onglet **Accès** à tout moment, sans devoir changer un mot de passe partagé quand quelqu'un quitte.
 
-## Transférer la possession de la ligue
+## Transférer la propriété de la ligue
 
-Pour céder votre ligue à un nouveau propriétaire, allez dans l'onglet **Accès** des paramètres de votre ligue et utilisez l'option de transfert de possession. Le nouveau propriétaire doit déjà avoir un compte League2GO. L'opération ne peut pas être inversée par l'ancien propriétaire.
+Pour céder votre ligue à un nouveau propriétaire, allez dans l'onglet **Accès** des paramètres de votre ligue, ouvrez le menu ⋮ à côté de votre nom et choisissez **Transférer la propriété**. Le nouveau propriétaire doit déjà être gestionnaire de la ligue: ajoutez-le d'abord comme gestionnaire. L'opération ne peut pas être inversée par l'ancien propriétaire.
 
-{% include image.html src="help/access-transfer-ownership-dialog.fr.png" caption="La boîte de confirmation du transfert de possession : l'avertissement d'action irréversible, le nom de la ligue à retaper et le courriel du nouveau propriétaire." %}
+{% include image.html src="help/access-transfer-ownership-dialog.fr.png" caption="La boîte de confirmation du transfert de propriété : l'avertissement d'action irréversible, le nom de la ligue à retaper et le courriel du nouveau propriétaire." %}
 
 **Avertissement au sujet des crédits de partie** : les crédits de partie appartiennent à la personne qui les a achetés, pas à la ligue. Ils ne suivent **pas** la ligue vers le nouveau propriétaire : les crédits inutilisés restent à l'ancien propriétaire. Avant de transférer :
 

@@ -34,7 +34,7 @@ Si vous êtes remplaçant dans une ligue, vous recevez une demande de remplaceme
 * Vous pouvez accepter ou refuser directement depuis la notification, ou depuis la section notifications de l'app.
 * Si la place est déjà comblée au moment de votre réponse, vous restez admissible aux prochaines demandes.
 
-{% include image.html src="help/player-substitute-request.fr.png" caption="Une demande de remplacement : les détails de la partie avec les boutons vert Joindre la partie et rouge Refuser." %}
+{% include image.html src="help/player-substitute-request.fr.png" caption="Une demande de remplacement : l'équipe, la position et les boutons Joindre la partie et Refuser la partie." %}
 
 ## Votre profil
 

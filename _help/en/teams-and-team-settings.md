@@ -34,7 +34,7 @@ You can set a **team color** to easily recognize the team across the pages, and 
 
 ## Target number of players per position
 
-In the **General** tab of your league settings, enable the **"Specify target number of players per team"** setting and configure a target for each position. This setting drives two behaviors:
+In the **General** tab of your league settings, enable the **"Specify the target number of players per team"** setting and configure a target for each position. This setting drives two behaviors:
 
 * **When substitute searches trigger.** A search only starts when the team is below its target: if the number of players at a position already meets the configured target, an absence does not trigger a search, and no substitute is contacted for a position that is already full. Use this if you do not want every absence replaced automatically.
 * **Auto-filling incomplete teams.** If a team has fewer regular players than the target, League2GO automatically adds open spots for the missing players when the substitute search starts for a game, and fills them from your league's substitutes. This lets you run a team that does not have a full roster of regulars.

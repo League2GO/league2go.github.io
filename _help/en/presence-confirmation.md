@@ -11,7 +11,7 @@ League2GO offers two models for knowing who will be at a game.
 
 ## Default: players declare absences
 
-By default, regular players are **presumed present** for their games. A player who cannot make a game declares an absence with the green/red button on the game, and a declared absence is what can trigger a [substitute search](/substitutes-overview/).
+By default, regular players are **presumed present** for their games. A player who cannot make a game declares an absence with the **Declare absence** button on the game, and a declared absence is what can trigger a [substitute search](/substitutes-overview/).
 
 This model suits most leagues: attendance is the norm, and only exceptions need action from players.
 
@@ -23,7 +23,7 @@ Some leagues prefer the opposite: no player is counted on until they have **conf
 
 Choose this model if your attendance is unpredictable (for example when silence from a player more often means "not coming" than "coming") and you would rather chase confirmations than discover no-shows at game time.
 
-{% include image.html src="help/presence-confirmation-request.en.png" caption="With presence confirmation enabled, the game page asks the player to confirm as game time approaches: green 'I will play' or red 'I can't play'." %}
+{% include image.html src="help/presence-confirmation-request.en.png" caption="With presence confirmation enabled, the game page asks the player to confirm as game time approaches: 'I'll be there' or 'I won't be there'." %}
 
 ## Enabling confirmation mode
 
@@ -31,7 +31,7 @@ Presence confirmation is **opt-in** and is turned on per league by the League2GO
 
 ## What players see
 
-* **Default mode**: the player sees the game with the green/red button and only acts to declare (or cancel) an absence.
+* **Default mode**: the player sees the game with the **Declare absence** button and only acts to declare (or cancel) an absence.
 * **Confirmation mode**: the player is asked to confirm their presence for each game; managers can see who has confirmed and who has not answered yet. <!-- TODO: verify how unanswered confirmations are displayed to managers -->
 
 For the player-side view of absences and games, see the [player guide](/player-guide/).

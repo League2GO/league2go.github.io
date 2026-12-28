@@ -38,7 +38,7 @@ If you can log in but your league or schedule is missing, your account coordinat
 
 ## Resetting your password
 
-Password reset happens on the **website** at https://league2go.com. Use the "forgot password" link on the login page. <!-- TODO: verify exact link label -->
+Password reset happens on the **website** at https://league2go.com. Use the **Forgot password?** link on the login page.
 
 * The reset email can land in your **spam folder**.
 * The reset link is **time-limited**; use it soon after it arrives, or request a new one.
@@ -52,7 +52,7 @@ Once you are registered, **only you** can edit your contact info; your manager c
 
 ## Joining a second league
 
-Nothing to do on your side: give the new league's manager the **same email and cell number** you already use on League2GO. As soon as they add you, the league appears in your account, next to the others.
+Give the new league's manager the **same email and cell number** you already use on League2GO. As soon as they add you, League2GO shows you a **League invitation**: click **Accept** so that the league can see your contact information, or **This is not my league** if you do not know it.
 
 ## Related articles
 

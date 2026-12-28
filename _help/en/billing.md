@@ -11,9 +11,9 @@ Billing is the league's ledger of what each player owes and has paid: no more pa
 
 ## Setting the season fee
 
-Start by recording a **season fee**. This fee is added to every player of the season. Each player's balance shows where they stand: **green** when the player owes nothing, **red** when they still owe money.
+Start by recording a **season fee**. This fee is added to every player of the season. Each player's balance shows where they stand: **black** when the player owes nothing, **red** when they still owe money.
 
-{% include image.html src="help/billing-player-balances.en.png" caption="The league billing page: every player with their balance (red when they still owe money, green when their account is settled), with the season selector and the season fee action above the list." %}
+{% include image.html src="help/billing-player-balances.en.png" caption="The league billing page: every player with their balance (red when they still owe money, black when their account is settled), with the season selector and the season fee action above the list." %}
 
 ## Recording transactions per player
 
@@ -26,7 +26,7 @@ Use the menu to the right of each player to record individual transactions:
 
 {% include image.html src="help/billing-transaction-types.en.png" caption="Registering a transaction on a player: the type list explains each of the four types (fee, payment, refund and credit) and how it moves the player's balance." %}
 
-To record a transaction for **all players at once**, use the **Save a transaction** button in the menu at the top of the table (useful, for example, when a game is cancelled).
+To record a transaction for **all players at once**, use the **Register a transaction** button at the top of the page (useful, for example, when a game is cancelled).
 
 ## Tracking who owes what
 

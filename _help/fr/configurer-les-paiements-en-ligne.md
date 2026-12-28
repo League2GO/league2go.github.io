@@ -55,9 +55,9 @@ Dans les paramètres de paiement, configurez le prix que les remplaçants paient
 
 Lorsqu'un remplaçant accepte un remplacement, une fenêtre lui demande de confirmer le paiement. La première fois, il entre sa carte de crédit; par la suite, la carte enregistrée rend le paiement instantané. S'il choisit de payer plus tard, il peut réafficher le formulaire de paiement à partir de la page de la partie, ou vous payer comptant à la partie.
 
-Vous voyez les montants payés et impayés sur la page de chaque partie. Dans **Facturation et paiements**, un remplacement impayé apparaît comme un frais en rouge; une fois payé, la balance revient à zéro et le montant devient vert. Rien à suivre à la main.
+Vous voyez les montants payés et impayés sur la page de chaque partie. Dans **Facturation et paiements**, un remplacement impayé apparaît comme un frais en rouge; une fois payé, la balance revient à zéro. Rien à suivre à la main.
 
-{% include image.html src="help/payment-billing-substitutes.fr.png" caption="La vue Facturation et paiements des remplaçants : les montants impayés de chaque remplaçant en rouge, avec le total perçu en vert." %}
+{% include image.html src="help/payment-billing-substitutes.fr.png" caption="La vue Facturation et paiements des remplaçants : les montants impayés de chaque remplaçant en rouge, avec le total perçu à côté du montant à recevoir." %}
 
 Pour le point de vue du remplaçant, voyez [payer en ligne comme joueur](/payer-en-ligne/).
 
@@ -73,7 +73,7 @@ Entrez le revenu désiré pour la ligue; le montant chargé à chaque joueur, fr
 
 Chaque joueur voit ensuite le frais en haut de son horaire, sur le site web et dans l'application mobile, et le paie par carte de crédit. Au fur et à mesure des paiements, l'écran **Facturation et paiements** montre le statut de chaque joueur, mis à jour automatiquement.
 
-{% include image.html src="help/payment-billing-season-fee-tracking.fr.png" caption="La liste de suivi des frais de saison : les joueurs notés comme payés portent le crochet vert avec la date, les joueurs impayés affichent encore leur frais en attente en rouge." %}
+{% include image.html src="help/payment-billing-season-fee-tracking.fr.png" caption="La liste de suivi des frais de saison : un frais payé porte une étiquette verte avec sa date, et les joueurs qui n'ont pas payé affichent encore leur solde en rouge." %}
 
 ## Les remboursements
 
