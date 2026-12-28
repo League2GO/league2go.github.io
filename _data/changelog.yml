@@ -11,6 +11,15 @@
 - week: 2026-12-28
   entries:
     - audience: managers
+      help: messaging
+      en:
+        title: "See who received your message"
+        body: "A message that you send to the league now shows how many people it reached, and how many by email, by notification and by SMS. Tap **Show recipients** to see the names. The people who were not reached come first."
+      fr:
+        title: "Voyez qui a reçu votre message"
+        body: "Un message que vous envoyez à la ligue montre maintenant combien de personnes il a rejointes, et combien par courriel, par notification et par texto. Touchez **Voir les destinataires** pour voir les noms. Les personnes qui n'ont pas été rejointes viennent en premier."
+
+    - audience: managers
       help: billing
       en:
         title: "A player's payments are easier to read"
