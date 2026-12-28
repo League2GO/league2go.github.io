@@ -11,6 +11,15 @@
 - week: 2026-12-28
   entries:
     - audience: managers
+      help: pricing-and-game-credits
+      en:
+        title: "Type the number of games that you want to buy"
+        body: "When you buy games, you can now type the number, or use the − and + buttons. A button for each discount level sets the smallest number of games that gets that discount."
+      fr:
+        title: "Tapez le nombre de parties que vous voulez acheter"
+        body: "Quand vous achetez des parties, vous pouvez maintenant taper le nombre, ou utiliser les boutons − et +. Un bouton pour chaque niveau de rabais choisit le plus petit nombre de parties qui donne ce rabais."
+
+    - audience: managers
       help: league-website
       en:
         title: "A slimmer header on your league's website"
