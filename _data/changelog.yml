@@ -11,6 +11,15 @@
 - week: 2026-12-28
   entries:
     - audience: managers
+      help: results-standings-statistics
+      en:
+        title: "Enter scores with large buttons on your phone"
+        body: "On a phone, each period now has its own row, with a large − and a large + button. You can still type the total. The goal and penalty forms are easier to fill in too."
+      fr:
+        title: "Entrez les pointages avec de gros boutons sur votre téléphone"
+        body: "Sur un téléphone, chaque période a maintenant sa propre ligne, avec un gros bouton − et un gros bouton +. Vous pouvez encore taper le total. Les formulaires de but et de punition sont aussi plus faciles à remplir."
+
+    - audience: managers
       help: messaging
       en:
         title: "See who received your message"
