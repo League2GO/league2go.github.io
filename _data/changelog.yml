@@ -11,6 +11,15 @@
 - week: 2026-12-28
   entries:
     - audience: managers
+      help: billing
+      en:
+        title: "A player's payments are easier to read"
+        body: "In billing, each payment of a player is now a row with its type, its amount, its note and its date. An online payment request also shows its state, for example **Marked paid**. All the actions are in the **⋯** menu of the row."
+      fr:
+        title: "Les paiements d'un joueur sont plus faciles à lire"
+        body: "Dans la facturation, chaque paiement d'un joueur est maintenant une ligne avec son type, son montant, sa note et sa date. Une demande de paiement en ligne montre aussi son état, par exemple **Noté payé**. Toutes les actions sont dans le menu **⋯** de la ligne."
+
+    - audience: managers
       help: roles-and-access
       en:
         title: "Managers, scorekeepers and referees on one screen"
