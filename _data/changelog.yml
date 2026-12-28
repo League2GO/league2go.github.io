@@ -8,6 +8,17 @@
 #
 # French copy: vous, no space before ? ! : ; or $, straight apostrophes.
 
+- week: 2026-12-28
+  entries:
+    - audience: managers
+      help: league-website
+      en:
+        title: "A slimmer header on your league's website"
+        body: "Your league's public site has a smaller header, so the schedule starts higher on a phone. A back link returns visitors to the page as they left it. The registration form now tells players what to correct, and confirms that their request was sent."
+      fr:
+        title: "Un en-tête plus mince sur le site de votre ligue"
+        body: "Le site public de votre ligue a un en-tête plus petit, et l'horaire commence donc plus haut sur un téléphone. Un lien de retour ramène les visiteurs à la page comme ils l'ont laissée. Le formulaire d'inscription dit maintenant aux joueurs quoi corriger, et confirme que leur demande est envoyée."
+
 - week: 2026-12-21
   entries:
     - audience: managers
