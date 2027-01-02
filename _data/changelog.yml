@@ -10,6 +10,15 @@
 
 - week: 2026-12-28
   entries:
+    - audience: managers
+      help: messaging
+      en:
+        title: "Write to one team, or to a division, more easily"
+        body: "A new message now starts with who gets it. Check **Some teams** to pick one team, several teams or a whole division, or tap **Check the whole league** to write to everyone. The line above the **Send** button tells you who gets the message."
+      fr:
+        title: "Écrivez plus facilement à une équipe ou à une division"
+        body: "Un nouveau message commence maintenant par les personnes à qui vous écrivez. Cochez **Certaines équipes** pour choisir une équipe, plusieurs équipes ou une division complète, ou touchez **Cocher toute la ligue** pour écrire à tout le monde. La ligne au-dessus du bouton **Envoyer** vous dit qui reçoit le message."
+
     - audience: everyone
       help: game-day
       en:
