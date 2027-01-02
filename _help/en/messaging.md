@@ -12,11 +12,14 @@ League2GO gives managers two ways to communicate: **messages** you send to a cho
 
 To send a message, open your league and go to **More** > **Messages**. Write your message, select the recipients, and send. No mailing list or individual texting needed. You can address:
 
-* **The whole league**: for example a rule change or an end-of-season announcement.
-* **A team**: information relevant to one roster only.
+* **The whole league**: tap **Check the whole league**, for example for a rule change or an end-of-season announcement. You can then uncheck what you don't want.
+* **One team, several teams or a division**: check **Some teams**, then the teams. If your league has divisions, the box of a division checks all its teams. The message goes to the regulars. Check **Team substitutes** to add the substitutes of these teams.
+* **The league substitutes**, or the **captains and staff** (scorekeepers, referees, managers).
 * **The players of a game**: ideal for a venue change or a cancellation notice for that game.
 
-{% include image.html src="help/messaging-new-message-recipients.en.png" caption="The Messages screen's new-message form: check who receives it under To (everyone in the league, team captains and more), or choose regulars and substitutes under Players, for the whole league or, from All teams, team by team." %}
+{% include image.html src="help/messaging-new-message-recipients.en.png" caption="The Messages screen's new-message form: check one or more choices under Who gets it?" %}
+
+The line above the **Send** button tells you who gets the message and how many people that is. You can also limit the message to some positions or rankings with the **Filter by position or ranking** link, for example to write only to the goaltenders.
 
 ## How players receive messages
 

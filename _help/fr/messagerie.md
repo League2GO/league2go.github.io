@@ -12,11 +12,14 @@ League2GO offre deux moyens de communication aux gestionnaires : les **messages*
 
 Pour envoyer un message, ouvrez votre ligue et allez dans **Plus** > **Messages**. Rédigez votre message, sélectionnez les destinataires et envoyez : pas besoin de liste d'envoi ni de textos individuels. Vous pouvez vous adresser :
 
-* **À toute la ligue** : par exemple un changement de règlement ou une annonce de fin de saison.
-* **À une équipe** : une information qui ne concerne qu'un alignement.
+* **À toute la ligue** : touchez **Cocher toute la ligue**, par exemple pour un changement de règlement ou une annonce de fin de saison. Vous pouvez ensuite décocher ce que vous ne voulez pas.
+* **À une équipe, à plusieurs équipes ou à une division** : cochez **Certaines équipes**, puis les équipes. Si votre ligue a des divisions, la case d'une division coche toutes ses équipes. Le message est envoyé aux réguliers. Cochez **Remplaçants d'équipe** pour ajouter les remplaçants de ces équipes.
+* **Aux remplaçants de la ligue**, ou aux **capitaines et au personnel** (marqueurs, arbitres, gestionnaires).
 * **Aux joueurs d'une partie** : idéal pour un changement de terrain ou un avis d'annulation pour cette partie.
 
-{% include image.html src="help/messaging-new-message-recipients.fr.png" caption="Le formulaire de nouveau message de l'écran Messages : cochez les destinataires sous À (toute la ligue, les capitaines et plus), ou choisissez les réguliers et les remplaçants sous Joueurs, pour toute la ligue ou, à partir de Toutes les équipes, équipe par équipe." %}
+{% include image.html src="help/messaging-new-message-recipients.fr.png" caption="Le formulaire de nouveau message de l'écran Messages : cochez un ou plusieurs choix sous À qui?" %}
+
+La ligne au-dessus du bouton **Envoyer** vous dit qui reçoit le message, et combien de personnes. Vous pouvez aussi limiter le message à certaines positions ou forces avec le lien **Filtrer par position ou force**, par exemple pour écrire seulement aux gardiens de but.
 
 ## Comment les joueurs reçoivent vos messages
 
